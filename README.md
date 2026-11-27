@@ -27,13 +27,13 @@ Se utilizó **Site.Master** para tener una estructura común en las páginas del
 
 En esta pantalla se ingresan los datos de una persona y se utiliza el botón **Registrar usuario** para guardar el registro en MySQL. El campo de fecha de nacimiento usa un selector de fecha.
 
-![Formulario de registro de usuarios](imagenes/01-formulario.png)
+![Formulario de registro de usuarios](imagenes/02-listado.png) 
 
 ### Listado de usuarios
 
 La página principal utiliza un control **GridView** para mostrar los registros activos. Cada fila cuenta con botones para **Ver**, **Editar** y **Anular** el usuario seleccionado.
 
-![Listado de usuarios registrados](imagenes/02-listado.png)
+![Listado de usuarios registrados](imagenes/01-formulario.png)
 
 ## 🩷 Base de datos MySQL
 
