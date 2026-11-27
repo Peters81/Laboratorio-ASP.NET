@@ -1,0 +1,26 @@
+LABORATORIO CRUD ASP.NET WEB FORMS / .NET FRAMEWORK 4.7.2
+
+Proyecto generado a partir del ZIP de trabajo enviado.
+
+ARCHIVOS PRINCIPALES
+- Pages/Index.aspx: tabla GridView y acciones Ver, Editar y Anular.
+- Pages/Crud.aspx: formulario con Nombre, Apellido y Fecha de nacimiento.
+- Pages/*.aspx.cs: eventos C# y procedimientos almacenados de MySQL.
+- Site.Master: navegación compartida mediante Bootstrap.
+- Content/Laboratorio.css: ajustes de diseño.
+- ../BaseDeDatos_MySQL.sql: tabla usuarios, auditoría y procedimientos.
+
+PASOS PARA ABRIR Y EJECUTAR
+1. Abre CRUD.slnx en Visual Studio (o CRUD/CRUD.csproj si tu versión no abre .slnx).
+2. Restaura paquetes NuGet desde la solución (clic derecho > Restaurar paquetes NuGet).
+3. Verifica que se haya instalado MySql.Data 8.0.33. Si la restauración da problemas, desde NuGet instala MySql.Data 8.0.33.
+4. Ejecuta BaseDeDatos_MySQL.sql en MySQL Workbench.
+5. Edita CRUD/Web.config: reemplaza CAMBIAR_CLAVE con tu contraseña local de MySQL y cambia uid/puerto si corresponde.
+6. Compila la solución (Ctrl+Shift+B). Abre /Pages/Index.aspx para probar el CRUD.
+7. Crea usuario, consulta, edita y anula. Un usuario anulado desaparece del listado pero conserva FechaEliminacion en la base.
+
+IMPORTANTE
+- No es posible probar una ejecución de IIS Express + MySQL desde este entorno Linux.
+- Los paquetes adicionales que NuGet determine como dependencia se instalarán al restaurar.
+- No se incluye contraseña real ni una base de datos instalada.
+- Se respetó la estructura original del proyecto y el estilo de procedimientos de la presentación.

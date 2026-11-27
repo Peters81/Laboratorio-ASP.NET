@@ -1,0 +1,10 @@
+/* Estilos del laboratorio */
+body { background: #f5f7fb; color: #223047; }
+.body-content { padding-top: 32px; padding-bottom: 24px; min-height: 75vh; }
+.navbar { box-shadow: 0 3px 14px rgba(17,24,39,.12); }
+.card { border: 1px solid #e7eaf2; border-radius: 14px; }
+.form-card { max-width: 720px; }
+h2 { font-weight: 700; letter-spacing: -.02em; }
+.form-control { min-height: 42px; }
+.table thead th { white-space: nowrap; color: #526070; font-size: .9rem; }
+footer { color: #64748b; font-size: .9rem; }
